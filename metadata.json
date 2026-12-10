@@ -1,0 +1,6 @@
+{
+  "name": "RK BRAND OFFICIAL",
+  "description": "Pro-level trading signal, learning academy, and VIP community hub by RK Brand Official.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
